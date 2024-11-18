@@ -1,0 +1,1 @@
+[universal link test](https://www.binance.th/app?_dp=L2Z1bmRzL2NvbnZlcnQ)
